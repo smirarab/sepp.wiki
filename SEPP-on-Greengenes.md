@@ -5,7 +5,8 @@ cd sepp-package/
 python setup.py config
 ```
 
-to configure the package. Anytime you move the package to a new directory, you need to run this again. 
+to configure the package. 
+Anytime you move the package to a new directory, you need to run this again. 
 
 Once configured, you can run
 
@@ -15,4 +16,7 @@ Once configured, you can run
 
 This will add the sequences from the input file to the Greengene tree. 
 
-Note this package does not require installation and will not use your installed SEPP even if it is installed. To change the SEPP settings, you can directly edit the `run-sepp.sh` file. 
+Notes:
+
+* You should use python2.7 not python3
+* This package does not require installation and will not use your installed SEPP even if it is installed. To change the SEPP settings, you can directly edit the `run-sepp.sh` file. 
