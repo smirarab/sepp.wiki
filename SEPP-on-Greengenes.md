@@ -1,4 +1,8 @@
-To run SEPP on Greengenes, download [this package](https://drive.google.com/open?id=0B0lcoFFOYQf8SUhHNHpIcXNjY0E) and unzip it; then run:
+This pacakge enables you to run SEPP on Greengenes
+
+### Download/install
+
+First, download [this package](https://drive.google.com/open?id=0B0lcoFFOYQf8SUhHNHpIcXNjY0E) and unzip it; then run:
 
 ```
 cd sepp-package/sepp
@@ -8,6 +12,7 @@ python setup.py config
 to configure the package. 
 Anytime you move the package to a new directory, you need to run this again. 
 
+### Run
 Once configured, you can run
 
 ```
@@ -16,8 +21,16 @@ Once configured, you can run
 
 This will add the sequences from the input file to the Greengene tree. 
 
-Notes:
+### Results
+
+* You will get a `.json` file, a `.tog` file, and a `.tre` file. These include results of placement using TIPP. The `.tre` file is the newick with the best placement for each fragment. The .tog file can be used with the [guppy](https://matsen.github.io/pplacer/generated_rst/guppy.html) package from pplacer.  To learn more about these, see [SEPP's tutorial](https://github.com/smirarab/sepp/tree/master/tutorial).
+* The reference tree has taxon ids instead of names. The mapping between names and the taxonomy is given in the file `sepp-package/ref/99_otu_taxonomy.txt`
+
+### Notes:
 
 * You should use python2.7 not python3
 * This package does not require installation and will not use your installed SEPP even if it is installed. To change the SEPP settings, you can directly edit the `run-sepp.sh` file. 
 * By default, will use all available cores on your node. Change the cpu variable inside `run-sepp.sh` to manually control the number of cores. This may prove important if you have too many cores and not enough memory per core. 
+* **Temporaries:** (ignore tips below if they don't make sense to you)
+    * To facilitate portability, we are putting the temporary directories inside the current directory. This is not the best strategy. To improve performance, you want to use the best available partition you have for temporary directories on your machine. Hopefully, you will use an SSD partition. To change the location of temporaries, edit the `run-sepp.sh` file and update `tmp` and `tmpssd`. See the file for examples. 
+    * After you are done with your run, you may want to remove the temporaries. Again, for portability, we don't put these on automatically removed temporary locations that all *nix systems have by default. You can change this by editing the two lines related to `tmp` and `tmpssd` 
