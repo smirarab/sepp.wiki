@@ -1,7 +1,7 @@
 To run SEPP on Greengenes, download [this package](https://drive.google.com/open?id=0B0lcoFFOYQf8SUhHNHpIcXNjY0E) and unzip it; then run:
 
 ```
-cd sepp-package/
+cd sepp-package/sepp
 python setup.py config
 ```
 
