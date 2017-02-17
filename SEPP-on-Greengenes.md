@@ -25,6 +25,7 @@ This will add the sequences from the input file to the Greengene tree.
 
 * You will get a `.json` file, a `.xml` file, and a `.tre` file. The `.json` file includes full results of placement. The `.tre` file is in the newick format and includes the best placement for each fragment. The xml file is similar, but in the NexML format. The `.json` file can be used with the [guppy](https://matsen.github.io/pplacer/generated_rst/guppy.html) package from pplacer to create visualizations and other stuff. To learn more about these, see [SEPP's tutorial](https://github.com/smirarab/sepp/tree/master/tutorial).
 * The reference tree has taxon ids instead of names. The mapping between names and the taxonomy is given in the file `sepp-package/ref/99_otu_taxonomy.txt`. 
+* You can use  [tax2tree](https://github.com/biocore/tax2tree) to decorate an existing taxonomy onto the resulting phylogenetic tree
 
 ### Notes:
 
