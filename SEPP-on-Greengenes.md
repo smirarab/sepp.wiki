@@ -16,7 +16,7 @@ Anytime you move the package to a new directory, you need to run this again.
 
 * this is a self-contained package and does not require usual SEPP installation steps.
 In fact, it will not use your installed SEPP even if you have it installed.
-
+* If you don't have `python3` in your path, update `run-sepp.sh`; any version of python starting from 2.7 would work. 
 
 ### Run
 Once configured, you can run
